@@ -32,6 +32,19 @@ Cloud Agent 环境无法直接调用 Figma MCP 写入（需 OAuth `mcp:connect`�
 
 ---
 
+## 本地校验插件（无需 Figma Desktop）
+
+Cloud Agent / CI 无法打开 Figma Desktop，因此提供一个基于 Node 的无头校验脚本，
+它用最小化的 `figma.*` mock 执行 `plugin/code.js`，验证设计系统能被无错构建：
+
+```bash
+node design/untitled-figma/plugin/validate.mjs
+```
+
+通过时会打印创建的页面、Section、Variable Collection、颜色变量与组件数量。
+
+---
+
 ## 源设计稿结构
 
 | Section | 画板数 | 内容 |
