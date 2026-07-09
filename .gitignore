@@ -57,6 +57,11 @@ dist/
 build/
 *.egg-info/
 
+# Local secrets
+.env
+.env.local
+.env.*.local
+
 # Personal notes and scratch files
 scratch/
 notes/
